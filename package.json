@@ -1,0 +1,14 @@
+{
+  "name": "berkay-portfolyo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Berkay Özdemir kişisel portfolyo sitesi (React + Vite) ve iletişim formu backend'i (Express + Nodemailer + SQLite)",
+  "workspaces": ["web", "backend"],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build --workspace web",
+    "start": "npm run build && npm run start --workspace backend",
+    "start:api": "npm run start --workspace backend"
+  },
+  "engines": { "node": ">=22.5" }
+}
