@@ -38,7 +38,7 @@ export const hakkimda = {
 };
 
 export const deneyim = [
-  { sirket: 'Eterna Teknoloji', pozisyon: 'Yazılım Geliştirme', tarih: 'Haziran – Ekim 2026', aciklama: 'Görüntü işleme, bot tespiti, yapay zekâ destekli ses işleme ve Laravel uygulamaları üzerine çalıştım.', teknolojiler: ['Görüntü İşleme', 'Bot Tespiti', 'AI Ses İşleme', 'Laravel'] },
+  { sirket: 'Eterna Teknoloji', pozisyon: 'Yazılım Geliştirme', tarih: 'Haziran 2026 – Devam ediyor', aciklama: 'Görüntü işleme, bot tespiti, yapay zekâ destekli ses işleme ve Laravel uygulamaları üzerine çalışıyorum.', teknolojiler: ['Görüntü İşleme', 'Bot Tespiti', 'AI Ses İşleme', 'Laravel'] },
   { sirket: 'Software Persona', pozisyon: 'Yazılım Stajyeri', tarih: 'Mart – Nisan 2026', aciklama: 'React ve Flutter arayüzleri geliştirdim, Figma tasarımlarını koda döktüm ve ASP.NET API entegrasyonları yaptım.', teknolojiler: ['React', 'Flutter', 'Figma', 'ASP.NET'] },
   { sirket: 'İSTE-XR2 Lab', pozisyon: 'Proje Geliştirici', tarih: 'Nisan – Temmuz 2025', aciklama: 'Unity ile VR tabanlı dijital ikiz ve XR çalışmaları geliştirdim.', teknolojiler: ['Unity', 'C#', 'VR', 'Dijital İkiz'] },
   { sirket: 'COMPORT Yazılım ve Sanayi Ticaret A.Ş.', pozisyon: 'Yazılım Stajyeri', tarih: 'Temmuz 2024', aciklama: 'Kurumsal yazılım geliştirme süreçlerini ve takım çalışmasını yakından deneyimledim.', teknolojiler: ['Kurumsal Geliştirme', 'Takım Çalışması'] },
